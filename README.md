@@ -15,3 +15,7 @@ Printable mounting parts and editable designs for Amiga projects.
 - [Amiga 4000D Ratte Auto Monitor Switch Bracket](ratte-auto-monitor-switch-bracket/): reinforced dual-VGA bracket with top-loading M3 nut slots for the RetroZen replica case.
 
 - [Amiga 2000 EATX drive caddy for Fractal Design Focus G](drive-caddy-2000-eatx/): two-part suspended drive cage for a slimline optical drive and two 3.5-inch floppy drives, with reinforced chassis fixings and captive M3 nuts.
+
+- [Amiga 4000 Power Distribution Board Mount](amiga-a4000-power-distribution-mount/): optical-drive side bracket with a raised PCB position and rear M3 nut pockets.
+
+- [Amiga 2000 EATX Power Distribution Board Mount for Fractal Design Focus G](amiga-a2000-eatx-power-distribution-mount/): reinforced bar for 126 mm fan mounting holes with flat fixing ends.
