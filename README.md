@@ -13,3 +13,5 @@ Printable mounting parts and editable designs for Amiga projects.
 - [Single USB-A Mount for Amiga 4000D](single-usb-mount/): two-part compression clamp for the RetroZen replica case and AMST-AF-BK cable, using four M3 × 8 mm fixings.
 
 - [Amiga 4000D Ratte Auto Monitor Switch Bracket](ratte-auto-monitor-switch-bracket/): reinforced dual-VGA bracket with top-loading M3 nut slots for the RetroZen replica case.
+
+- [Amiga 2000 EATX drive caddy for Fractal Design Focus G](drive-caddy-2000-eatx/): two-part suspended drive cage for a slimline optical drive and two 3.5-inch floppy drives, with reinforced chassis fixings and captive M3 nuts.
