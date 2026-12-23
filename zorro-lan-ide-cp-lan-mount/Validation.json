@@ -1,8 +1,8 @@
 {
-  "revision": "0.8",
+  "revision": "0.9",
   "closed_manifold": true,
   "connected_components": 1,
-  "triangles": 1744,
+  "triangles": 1720,
   "print_bounds_mm": [
     [
       -18.9127,

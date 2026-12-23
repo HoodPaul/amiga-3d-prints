@@ -1,4 +1,4 @@
-// Zorro LAN IDE CP - LAN Mount, revision 0.8
+// Zorro LAN IDE CP - LAN Mount, revision 0.9
 // Units mm. x across case, y into case, z upwards.
 // Inside case wall y=0. Case aperture x,z = +/-9.5.
 // Case fixings x=+/-14,z=0. PCB component side up.
@@ -46,8 +46,8 @@ module nut_track_void(x){translate([x,upright_thickness+nut_depth,0]) rotate([90
 module bracket(){difference(){union(){
  for(i=[0:1]) nut_track(i);
  // continuous 2 mm faceplate behind the case, with 2 mm top border
- translate([-18,0,pcb_underside-base_thickness])
- cube([36,upright_thickness,11.5-(pcb_underside-base_thickness)]);
+ translate([leg_left(0),0,pcb_underside-base_thickness])
+ cube([leg_right(1)-leg_left(0),upright_thickness,11.5-(pcb_underside-base_thickness)]);
  // Continuous 2 mm feet, matching holder widths; PCB holes unchanged.
  for(i=[0:1]) let(y=board_edge+edge_to_hole[i])
  translate([leg_left(i),0,pcb_underside-base_thickness])

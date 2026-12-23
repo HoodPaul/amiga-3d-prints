@@ -6,8 +6,8 @@ An adjustable internal mount for the separate LAN socket PCB of the Amiga Zorro 
 
 ## Files
 
-- [Printable STL, v0.8](Zorro-LAN-IDE-CP-LAN-Mount-v0.8.stl)
-- [Editable OpenSCAD model, v0.8](Zorro-LAN-IDE-CP-LAN-Mount-v0.8.scad)
+- [Printable STL, v0.9](Zorro-LAN-IDE-CP-LAN-Mount-v0.9.stl)
+- [Editable OpenSCAD model, v0.9](Zorro-LAN-IDE-CP-LAN-Mount-v0.9.scad)
 - [Geometry validation](Validation.json)
 
 ## Design
@@ -46,8 +46,8 @@ STL units are millimetres. Print at 100% scale in the supplied orientation, with
 
 Choose bolt lengths to suit the complete hardware stack. The reduced opening and reinforced supports require a physical fit check before final assembly.
 
-## Revision 0.8
+## Revision 0.9
 
-The opening is 16.20 × 14.00 mm, centred horizontally with the lower edge retained. Compared with v0.7, each side moves inward by 0.10 mm and the top moves down by 0.36 mm. Wider feet and continuous nut-holder supports improve the connection to the base. Mounting-hole positions and nominal M3 nut/slot dimensions are retained. A 0.01 mm Boolean overlap at the nut-channel front avoids coincident mesh surfaces.
+The faceplate outer edges now align with the nut holders and feet: X=-18.9127 to +19.3293 mm, giving a total width of 38.242 mm. The opening remains 16.20 × 14.00 mm, centred on the original socket axis with its lower edge retained. Mounting holes, nut channels, support feet and thicknesses are unchanged from v0.8. A 0.01 mm Boolean overlap at the nut-channel front avoids coincident mesh surfaces.
 
 This revision has been checked digitally but has not yet been physically print-tested. Documentation is generalised for reuse and omits individual build history.
