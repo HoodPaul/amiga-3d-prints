@@ -1,0 +1,34 @@
+{
+  "revision": "0.7",
+  "closed_manifold": true,
+  "connected_components": 1,
+  "triangles": 1744,
+  "print_bounds_mm": [
+    [
+      -18.9127,
+      -11.5,
+      0.0
+    ],
+    [
+      19.3293,
+      9.51,
+      14.6206
+    ]
+  ],
+  "opening_mm": [
+    16.4,
+    14.36
+  ],
+  "case_fixing_centres_mm": 28,
+  "pcb_hole_centres_assembly_mm": [
+    [
+      -15.4127,
+      10.61262
+    ],
+    [
+      15.8293,
+      11.12062
+    ]
+  ],
+  "physical_fit_tested": false
+}

@@ -22,3 +22,5 @@ Printable mounting parts and editable designs for Amiga projects.
 
 - [Amiga A4000 Keyboard-Mouse Plate](amiga-a4000-keyboard-mouse-plate/): reinforced 85 mm cover plate for the side mouse/joystick ports, with 5 mm overlap across a 75 mm case opening.
 
+
+- [Zorro LAN IDE CP - LAN Mount](zorro-lan-ide-cp-lan-mount/): adjustable LAN socket PCB bracket with a close-fitting bezel, captive M3 nuts and reinforced support feet.
