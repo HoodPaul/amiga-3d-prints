@@ -1,4 +1,4 @@
-// Zorro LAN IDE CP - LAN Mount, revision 0.7
+// Zorro LAN IDE CP - LAN Mount, revision 0.8
 // Units mm. x across case, y into case, z upwards.
 // Inside case wall y=0. Case aperture x,z = +/-9.5.
 // Case fixings x=+/-14,z=0. PCB component side up.
@@ -12,8 +12,8 @@ pcb_thickness=1.6; // ASSUMED: measure board
 housing_height=13.97; // Bel SI-50170-F sheet 3 maximum housing
 socket_height=15.21; // envelope including upper EMI spring
 socket_width=17.98; // envelope including side EMI springs
-opening_width=16.4; // 1 mm added on each side
-opening_height=socket_height+0.4-1.25; // top lowered 1.25 mm; bottom retained
+opening_width=16.20; // centred on socket axis
+opening_height=14.00; // bottom retained
 top_clearance=0.2;
 upright_thickness=2;
 base_thickness=2;
@@ -54,7 +54,7 @@ module bracket(){difference(){union(){
  cube([leg_right(i)-leg_left(i),y+3.5,base_thickness]);
  }
  for(x=[-case_pitch/2,case_pitch/2]) nut_track_void(x);
- // Reduced bezel opening: bottom z=-6.11, top z=8.25
+ // Reduced bezel opening: bottom z=-6.11, top z=7.89
  translate([-opening_width/2,-1,pcb_underside+pcb_thickness-0.2])
  cube([opening_width,upright_thickness+2,opening_height]);
  // slots centred on case aperture centreline; nominal bolts at slot midpoints

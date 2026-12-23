@@ -1,5 +1,5 @@
 {
-  "revision": "0.7",
+  "revision": "0.8",
   "closed_manifold": true,
   "connected_components": 1,
   "triangles": 1744,
@@ -16,8 +16,8 @@
     ]
   ],
   "opening_mm": [
-    16.4,
-    14.36
+    16.2,
+    14.0
   ],
   "case_fixing_centres_mm": 28,
   "pcb_hole_centres_assembly_mm": [

@@ -6,8 +6,8 @@ An adjustable internal mount for the separate LAN socket PCB of the Amiga Zorro 
 
 ## Files
 
-- [Printable STL, v0.7](Zorro-LAN-IDE-CP-LAN-Mount-v0.7.stl)
-- [Editable OpenSCAD model, v0.7](Zorro-LAN-IDE-CP-LAN-Mount-v0.7.scad)
+- [Printable STL, v0.8](Zorro-LAN-IDE-CP-LAN-Mount-v0.8.stl)
+- [Editable OpenSCAD model, v0.8](Zorro-LAN-IDE-CP-LAN-Mount-v0.8.scad)
 - [Geometry validation](Validation.json)
 
 ## Design
@@ -16,7 +16,7 @@ The mount combines a 2 mm faceplate, two 2 mm PCB support feet and top-loading c
 
 | Feature | Dimension |
 | --- | --- |
-| NIC opening | 16.40 mm wide × 14.36 mm high |
+| NIC opening | 16.20 mm wide × 14.00 mm high |
 | Case opening reference | 19 × 19 mm |
 | Case fixing centres | 28 mm horizontally |
 | Case bolt clearance | 3.4 mm |
@@ -46,8 +46,8 @@ STL units are millimetres. Print at 100% scale in the supplied orientation, with
 
 Choose bolt lengths to suit the complete hardware stack. The reduced opening and reinforced supports require a physical fit check before final assembly.
 
-## Revision 0.7
+## Revision 0.8
 
-The opening is narrowed by 1 mm on each side and reduced by 1.25 mm at the top, retaining the lower edge. Wider feet and continuous nut-holder supports improve the connection to the base. Mounting-hole positions and nominal M3 nut/slot dimensions are retained. A 0.01 mm Boolean overlap at the nut-channel front avoids coincident mesh surfaces.
+The opening is 16.20 × 14.00 mm, centred horizontally with the lower edge retained. Compared with v0.7, each side moves inward by 0.10 mm and the top moves down by 0.36 mm. Wider feet and continuous nut-holder supports improve the connection to the base. Mounting-hole positions and nominal M3 nut/slot dimensions are retained. A 0.01 mm Boolean overlap at the nut-channel front avoids coincident mesh surfaces.
 
 This revision has been checked digitally but has not yet been physically print-tested. Documentation is generalised for reuse and omits individual build history.
