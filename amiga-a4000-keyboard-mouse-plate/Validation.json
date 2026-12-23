@@ -1,0 +1,68 @@
+{
+  "status": "Digital geometry checks passed; physical fit not recorded",
+  "parameters_mm": {
+    "width": 85.0,
+    "height": 20.0,
+    "face_thickness": 2.0,
+    "port_pitch": 35.052,
+    "port_centre_height": 10.0,
+    "port_pair_offset": 0.0,
+    "fixing_pitch": 24.99,
+    "fixing_hole": 3.4,
+    "cutout_width": 20.4,
+    "cutout_height": 11.4,
+    "cutout_angle": 10.0,
+    "cutout_corner": 0.8,
+    "rib_height": 2.0,
+    "rib_projection": 4.0,
+    "rib_width": 72.0,
+    "case_gap": 75.0
+  },
+  "valid_CAD": true,
+  "solid_count": 1,
+  "bounds_mm": [
+    85.0,
+    20.0,
+    6.0
+  ],
+  "volume_mm3": 3067.1436868130127,
+  "fixing_centres_x_from_left_mm": [
+    12.479000000000001,
+    37.469,
+    47.531,
+    72.521
+  ],
+  "triangles": 6132,
+  "overlap_each_side_mm": 5.0,
+  "rib_clearance_each_side_of_gap_mm": 1.5,
+  "manufacturer_STEP_interference_mm3": [
+    0.0,
+    0.0
+  ],
+  "rib_to_connector_flange_vertical_gap_mm": 1.7250000000000014,
+  "STL": {
+    "triangles": 6132,
+    "watertight_edge_counts": true,
+    "signed_volume_mm3": 3067.152039767519,
+    "bounds_mm": [
+      85.0,
+      20.0,
+      6.0
+    ]
+  },
+  "OpenSCAD_STL": {
+    "triangles": 2388,
+    "watertight_edge_counts": true,
+    "signed_volume_mm3": 3067.2031320340006,
+    "bounds_mm": [
+      85.0,
+      20.0,
+      6.0
+    ]
+  },
+  "OpenSCAD_volume_difference_percent": 0.0016657885171391393,
+  "PCB_git_blob_sha1": "2c4e654fd55bf2eb3de87796e2c3b6e4a22147fe",
+  "connector_drawing_sha256": "3a0a6a2e980cf971c79c0134cfb202ebbbaad48a767e2114ed174a6c45b75e70",
+  "project": "Amiga A4000 Keyboard-Mouse Plate",
+  "version": "0.2"
+}

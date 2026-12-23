@@ -19,3 +19,6 @@ Printable mounting parts and editable designs for Amiga projects.
 - [Amiga 4000 Power Distribution Board Mount](amiga-a4000-power-distribution-mount/): optical-drive side bracket with a raised PCB position and rear M3 nut pockets.
 
 - [Amiga 2000 EATX Power Distribution Board Mount for Fractal Design Focus G](amiga-a2000-eatx-power-distribution-mount/): reinforced bar for 126 mm fan mounting holes with flat fixing ends.
+
+- [Amiga A4000 Keyboard-Mouse Plate](amiga-a4000-keyboard-mouse-plate/): reinforced 85 mm cover plate for the side mouse/joystick ports, with 5 mm overlap across a 75 mm case opening.
+
