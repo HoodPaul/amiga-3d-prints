@@ -1,0 +1,14 @@
+# Local CAD backups
+*.FCStd[0-9]*
+*.blend[0-9]*
+*~
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+desktop.ini

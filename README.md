@@ -1,6 +1,6 @@
 # Amiga 3D Prints
 
-Printable mounting parts and editable designs for Amiga projects.
+Printable drive trays, port brackets and mounting parts for the Amiga 2000 EATX, Amiga 4000 and Zorro LAN IDE CP.
 
 > [!WARNING]
 > **Hobbyist project. Build and use at your own risk.**
@@ -11,26 +11,33 @@ Printable mounting parts and editable designs for Amiga projects.
 
 ## Projects
 
-- [Amiga Zorro LAN IDE CP Ethernet bezel spacers](zorro-lan-ide-cp/ethernet-bezel-spacers/): paired mounting blocks in 12–16 mm heights, with captive M3 nuts and adjustable bezel fixings.
+Choose a part to see its files, dimensions and fitting notes. Check the case and mounting points before printing. The available file formats are listed for each design.
 
-- [Amiga A4000 SD35VC0 expansion bay bracket](sd35vc0-expansion-bay-bracket/): SD-to-IDE adaptor tray with a square front face, honeycomb base and recessed M3 nuts.
+### Amiga 2000 EATX · Fractal Design Focus G
 
-- [BlueSCSI A4000 Tray](bluescsi-a4000-tray/): low-profile BlueSCSI 50-pin tray with hexagonal cut-outs for the RetroZen Amiga 4000D replica case.
+| Part | Fit and purpose | Files |
+| --- | --- | --- |
+| [Drive caddy](drive-caddy-2000-eatx/) | Suspended two-piece frame for a slim optical drive and two 3.5-inch floppy drives, with reinforced fixings and captive M3 nuts | STL, STEP |
+| [Power distribution board mount](amiga-a2000-eatx-power-distribution-mount/) | Reinforced bar spanning fan mounting holes on 126 mm centres, with flat fixing tabs | STL, 3MF, OpenSCAD |
 
-- [Single USB-A Mount for Amiga 4000D](single-usb-mount/): two-part compression clamp for the RetroZen replica case and AMST-AF-BK cable, using four M3 × 8 mm fixings.
+### Amiga 4000 and 4000D
 
-- [Amiga 4000D Ratte Auto Monitor Switch Bracket](ratte-auto-monitor-switch-bracket/): reinforced dual-VGA bracket with top-loading M3 nut slots for the RetroZen replica case.
+| Part | Fit and purpose | Files |
+| --- | --- | --- |
+| [BlueSCSI tray](bluescsi-a4000-tray/) | Low-profile tray with hexagonal cut-outs for a 50-pin BlueSCSI in the RetroZen replica case | STL, OpenSCAD |
+| [SD35VC0 expansion bay bracket](sd35vc0-expansion-bay-bracket/) | SD-to-IDE tray with a square front face, honeycomb base and recessed M3 nuts | STL, 3MF |
+| [Power distribution board mount](amiga-a4000-power-distribution-mount/) | Side bracket for an optical drive, with a raised PCB position and rear M3 nut pockets | STL, 3MF, OpenSCAD |
+| [Single USB-A mount](single-usb-mount/) | Two-piece clamp for the RetroZen replica case and AMST-AF-BK cable, using four M3 × 8 mm fixings | STL, OpenSCAD |
+| [Ratte Auto Monitor Switch bracket](ratte-auto-monitor-switch-bracket/) | Dual VGA openings and top-loading M3 nut slots for the RetroZen replica case | STL, OpenSCAD |
+| [Mouse and joystick port plate](amiga-a4000-keyboard-mouse-plate/) | 85 mm cover with a 5 mm overlap on each side of a 75 mm case opening | STL, STEP, OpenSCAD |
 
-- [Amiga 2000 EATX drive caddy for Fractal Design Focus G](drive-caddy-2000-eatx/): two-part suspended drive cage for a slimline optical drive and two 3.5-inch floppy drives, with reinforced chassis fixings and captive M3 nuts.
+### Zorro LAN IDE CP
 
-- [Amiga 4000 Power Distribution Board Mount](amiga-a4000-power-distribution-mount/): optical-drive side bracket with a raised PCB position and rear M3 nut pockets.
+| Part | Fit and purpose | Files |
+| --- | --- | --- |
+| [LAN socket mount](zorro-lan-ide-cp-lan-mount/) | Adjustable PCB bracket with a close-fitting bezel, captive M3 nuts and reinforced feet | STL, OpenSCAD |
+| [Ethernet bezel spacers](zorro-lan-ide-cp/ethernet-bezel-spacers/) | Paired 12–16 mm blocks with captive M3 nuts and adjustable bezel fixings | STL, OpenSCAD |
 
-- [Amiga 2000 EATX Power Distribution Board Mount for Fractal Design Focus G](amiga-a2000-eatx-power-distribution-mount/): reinforced bar for 126 mm fan mounting holes with flat fixing ends.
-
-- [Amiga A4000 Keyboard-Mouse Plate](amiga-a4000-keyboard-mouse-plate/): reinforced 85 mm cover plate for the side mouse/joystick ports, with 5 mm overlap across a 75 mm case opening.
-
-
-- [Zorro LAN IDE CP - LAN Mount](zorro-lan-ide-cp-lan-mount/): adjustable LAN socket PCB bracket with a close-fitting bezel, captive M3 nuts and reinforced support feet.
 
 ## Reproduction
 
@@ -39,3 +46,11 @@ You may make these parts or have them made for **personal and non-commercial use
 ## Attribution
 
 Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Please retain the project and any template credits when sharing these designs. Where UK Computing or JMC artwork is present, please keep it in its existing position on shared versions and printed parts. See [attribution and supplied artwork](NOTICE.md).
+
+## Related projects
+
+- [Power distribution board](https://github.com/HoodPaul/amiga-power-distribution) · Choose the 5 V or 12 V fan version for the two mounts above.
+- [Right-angle DB23 connector](https://github.com/HoodPaul/amiga-db23-alternative) · Print the bracket, test gauges and wire-forming tools for a video or floppy port.
+- [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Explore a two-header IDE design for an A4000D storage upgrade.
+
+[Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
