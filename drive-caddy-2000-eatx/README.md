@@ -6,6 +6,12 @@ Two-part printable replacement for the original metal 5.25-inch drive cage in a 
 
 Designed for one slimline optical drive and two standard 3.5-inch floppy drives, or a floppy drive and a mechanically compatible Gotek replacement. The stack is centred horizontally, with all drive bezels aligned to a common front plane.
 
+## Draft print in the Focus G
+
+![Draft 3D-printed carrier in the Focus G front panel with a slim DVD drive at the top, a floppy drive in the middle and a Gotek fascia below](a2000-eatx-drive-carrier-draft.png)
+
+The draft print shows how the three bezels sit within the original mesh surround. The [A2000 EATX build diary](https://hoodpaul.github.io/amiga-builds/builds/a2000-eatx.html#case-and-drive-fit) covers the case fit. See [Key dimensions and revisions](#key-dimensions-and-revisions) for the optical drive rail and lower mounting hole positions in the released carrier.
+
 ## Files
 
 | Part | Printable STL | Editable STEP |
