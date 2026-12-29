@@ -24,6 +24,7 @@ Choose a part to see its files, dimensions and fitting notes. Check the case and
 
 | Part | Fit and purpose | Files |
 | --- | --- | --- |
+| [68060 CPU fan bracket](amiga-a4000-cpu-fan-bracket/) | Fits a 60 × 60 × 15 mm fan over the 50 × 50 × 15 mm heatsink on the A4000D’s BFG9060 | 3MF, Bambu Studio 3MF |
 | [BlueSCSI tray](bluescsi-a4000-tray/) | Low-profile tray with hexagonal cut-outs for a 50-pin BlueSCSI in the RetroZen replica case | STL, OpenSCAD |
 | [SD35VC0 expansion bay bracket](sd35vc0-expansion-bay-bracket/) | SD-to-IDE tray with a square front face, honeycomb base and recessed M3 nuts | STL, 3MF |
 | [Power distribution board mount](amiga-a4000-power-distribution-mount/) | Side bracket for an optical drive, with a raised PCB position and rear M3 nut pockets | STL, 3MF, OpenSCAD |
