@@ -15,6 +15,12 @@ Choose a part to see its files, dimensions and fitting notes. Check the case and
 
 <!-- PRINT-PROJECTS:START -->
 
+### Amiga 1200 Tower
+
+| Part | Fit and purpose | Files | Preview |
+| --- | --- | --- | :---: |
+| [A1200 Tower USB hub mount](a1200-tower-usb-hub-mount/) | This bracket holds a USB hub below the power supply in a Fractal Design Focus G. It reuses the two holes for a dummy load on arymanx’s rear panel. | 3MF | <a href="a1200-tower-usb-hub-mount/Preview.png"><img src="a1200-tower-usb-hub-mount/Preview.png" width="160" alt="A1200 Tower USB hub mount"></a> |
+
 ### Amiga 2000 EATX · Fractal Design Focus G
 
 | Part | Fit and purpose | Files | Preview |
