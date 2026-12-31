@@ -17,29 +17,29 @@ Choose a part to see its files, dimensions and fitting notes. Check the case and
 
 ### Amiga 2000 EATX · Fractal Design Focus G
 
-| Part | Fit and purpose | Files |
-| --- | --- | --- |
-| [Drive caddy](drive-caddy-2000-eatx/) | Suspended two-piece frame for a slim optical drive and two 3.5-inch floppy drives, with reinforced fixings and captive M3 nuts | STL, STEP |
-| [Power distribution board mount](amiga-a2000-eatx-power-distribution-mount/) | Reinforced bar spanning fan mounting holes on 126 mm centres, with flat fixing tabs | STL, 3MF, OpenSCAD |
+| Part | Fit and purpose | Files | Preview |
+| --- | --- | --- | :---: |
+| [Drive caddy](drive-caddy-2000-eatx/) | Suspended two-piece frame for a slim optical drive and two 3.5-inch floppy drives, with reinforced fixings and captive M3 nuts | STL, STEP | <a href="drive-caddy-2000-eatx/Preview.png"><img src="drive-caddy-2000-eatx/Preview.png" width="160" alt="Drive caddy"></a> |
+| [Power distribution board mount](amiga-a2000-eatx-power-distribution-mount/) | Reinforced bar spanning fan mounting holes on 126 mm centres, with flat fixing tabs | STL, 3MF, OpenSCAD | <a href="amiga-a2000-eatx-power-distribution-mount/Preview.jpg"><img src="amiga-a2000-eatx-power-distribution-mount/Preview.jpg" width="160" alt="Power distribution board mount"></a> |
 
 ### Amiga 4000 and 4000D
 
-| Part | Fit and purpose | Files |
-| --- | --- | --- |
-| [68060 CPU fan bracket](amiga-a4000-cpu-fan-bracket/) | Fits a 60 × 60 × 15 mm fan over the 50 × 50 × 15 mm heatsink on the A4000D’s BFG9060 | 3MF, Bambu Studio 3MF |
-| [BlueSCSI tray](bluescsi-a4000-tray/) | Low-profile tray with hexagonal cut-outs for a 50-pin BlueSCSI in the RetroZen replica case | STL, OpenSCAD |
-| [SD35VC0 expansion bay bracket](sd35vc0-expansion-bay-bracket/) | SD-to-IDE tray with a square front face, honeycomb base and recessed M3 nuts | STL, 3MF |
-| [Power distribution board mount](amiga-a4000-power-distribution-mount/) | Side bracket for an optical drive, with a raised PCB position and rear M3 nut pockets | STL, 3MF, OpenSCAD |
-| [Single USB-A mount](single-usb-mount/) | Two-piece clamp for the RetroZen replica case and AMST-AF-BK cable, using four M3 × 8 mm fixings | STL, OpenSCAD |
-| [Ratte Auto Monitor Switch bracket](ratte-auto-monitor-switch-bracket/) | Dual VGA openings and top-loading M3 nut slots for the RetroZen replica case | STL, OpenSCAD |
-| [Mouse and joystick port plate](amiga-a4000-keyboard-mouse-plate/) | 85 mm cover with a 5 mm overlap on each side of a 75 mm case opening | STL, STEP, OpenSCAD |
+| Part | Fit and purpose | Files | Preview |
+| --- | --- | --- | :---: |
+| [68060 CPU fan bracket](amiga-a4000-cpu-fan-bracket/) | Fits a 60 × 60 × 15 mm fan over the 50 × 50 × 15 mm heatsink on the A4000D’s BFG9060 | 3MF, Bambu Studio 3MF | <a href="amiga-a4000-cpu-fan-bracket/Preview.png"><img src="amiga-a4000-cpu-fan-bracket/Preview.png" width="160" alt="68060 CPU fan bracket"></a> |
+| [BlueSCSI tray](bluescsi-a4000-tray/) | Low-profile tray with hexagonal cut-outs for a 50-pin BlueSCSI in the RetroZen replica case | STL, OpenSCAD | <a href="bluescsi-a4000-tray/Preview.png"><img src="bluescsi-a4000-tray/Preview.png" width="160" alt="BlueSCSI tray"></a> |
+| [SD35VC0 expansion bay bracket](sd35vc0-expansion-bay-bracket/) | SD-to-IDE tray with a square front face, honeycomb base and recessed M3 nuts | STL, 3MF | <a href="sd35vc0-expansion-bay-bracket/SD-IDE-A4000-Preview.png"><img src="sd35vc0-expansion-bay-bracket/SD-IDE-A4000-Preview.png" width="160" alt="SD35VC0 expansion bay bracket"></a> |
+| [Power distribution board mount](amiga-a4000-power-distribution-mount/) | Side bracket for an optical drive, with a raised PCB position and rear M3 nut pockets | STL, 3MF, OpenSCAD | <a href="amiga-a4000-power-distribution-mount/Preview.jpg"><img src="amiga-a4000-power-distribution-mount/Preview.jpg" width="160" alt="Power distribution board mount"></a> |
+| [Single USB-A mount](single-usb-mount/) | Two-piece clamp for the RetroZen replica case and AMST-AF-BK cable, using four M3 × 8 mm fixings | STL, OpenSCAD | <a href="single-usb-mount/Preview.png"><img src="single-usb-mount/Preview.png" width="160" alt="Single USB-A mount"></a> |
+| [Ratte Auto Monitor Switch bracket](ratte-auto-monitor-switch-bracket/) | Dual VGA openings and top-loading M3 nut slots for the RetroZen replica case | STL, OpenSCAD | <a href="ratte-auto-monitor-switch-bracket/Preview.png"><img src="ratte-auto-monitor-switch-bracket/Preview.png" width="160" alt="Ratte Auto Monitor Switch bracket"></a> |
+| [Mouse and joystick port plate](amiga-a4000-keyboard-mouse-plate/) | 85 mm cover with a 5 mm overlap on each side of a 75 mm case opening | STL, STEP, OpenSCAD | <a href="amiga-a4000-keyboard-mouse-plate/Preview.png"><img src="amiga-a4000-keyboard-mouse-plate/Preview.png" width="160" alt="Mouse and joystick port plate"></a> |
 
 ### Zorro LAN IDE CP
 
-| Part | Fit and purpose | Files |
-| --- | --- | --- |
-| [LAN socket mount](zorro-lan-ide-cp-lan-mount/) | Adjustable PCB bracket with a close-fitting bezel, captive M3 nuts and reinforced feet | STL, OpenSCAD |
-| [Ethernet bezel spacers](zorro-lan-ide-cp/ethernet-bezel-spacers/) | Paired 12–16 mm blocks with captive M3 nuts and adjustable bezel fixings | STL, OpenSCAD |
+| Part | Fit and purpose | Files | Preview |
+| --- | --- | --- | :---: |
+| [LAN socket mount](zorro-lan-ide-cp-lan-mount/) | Adjustable PCB bracket with a close-fitting bezel, captive M3 nuts and reinforced feet | STL, OpenSCAD | <a href="zorro-lan-ide-cp-lan-mount/Preview.png"><img src="zorro-lan-ide-cp-lan-mount/Preview.png" width="160" alt="LAN socket mount"></a> |
+| [Ethernet bezel spacers](zorro-lan-ide-cp/ethernet-bezel-spacers/) | Paired 12–16 mm blocks with captive M3 nuts and adjustable bezel fixings | STL, OpenSCAD | <a href="zorro-lan-ide-cp/ethernet-bezel-spacers/Preview.png"><img src="zorro-lan-ide-cp/ethernet-bezel-spacers/Preview.png" width="160" alt="Ethernet bezel spacers"></a> |
 
 <!-- PRINT-PROJECTS:END -->
 
