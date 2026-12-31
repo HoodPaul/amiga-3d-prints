@@ -1,0 +1,64 @@
+[
+  {
+    "id": "focus",
+    "title": "Amiga 2000 EATX · Fractal Design Focus G",
+    "projects": {
+      "drive-caddy-2000-eatx": {
+        "name": "Drive caddy",
+        "description": "Suspended two-piece frame for a slim optical drive and two 3.5-inch floppy drives, with reinforced fixings and captive M3 nuts"
+      },
+      "amiga-a2000-eatx-power-distribution-mount": {
+        "name": "Power distribution board mount",
+        "description": "Reinforced bar spanning fan mounting holes on 126 mm centres, with flat fixing tabs"
+      }
+    }
+  },
+  {
+    "id": "a4000",
+    "title": "Amiga 4000 and 4000D",
+    "projects": {
+      "amiga-a4000-cpu-fan-bracket": {
+        "name": "68060 CPU fan bracket",
+        "description": "Fits a 60 × 60 × 15 mm fan over the 50 × 50 × 15 mm heatsink on the A4000D’s BFG9060"
+      },
+      "bluescsi-a4000-tray": {
+        "name": "BlueSCSI tray",
+        "description": "Low-profile tray with hexagonal cut-outs for a 50-pin BlueSCSI in the RetroZen replica case"
+      },
+      "sd35vc0-expansion-bay-bracket": {
+        "name": "SD35VC0 expansion bay bracket",
+        "description": "SD-to-IDE tray with a square front face, honeycomb base and recessed M3 nuts"
+      },
+      "amiga-a4000-power-distribution-mount": {
+        "name": "Power distribution board mount",
+        "description": "Side bracket for an optical drive, with a raised PCB position and rear M3 nut pockets"
+      },
+      "single-usb-mount": {
+        "name": "Single USB-A mount",
+        "description": "Two-piece clamp for the RetroZen replica case and AMST-AF-BK cable, using four M3 × 8 mm fixings"
+      },
+      "ratte-auto-monitor-switch-bracket": {
+        "name": "Ratte Auto Monitor Switch bracket",
+        "description": "Dual VGA openings and top-loading M3 nut slots for the RetroZen replica case"
+      },
+      "amiga-a4000-keyboard-mouse-plate": {
+        "name": "Mouse and joystick port plate",
+        "description": "85 mm cover with a 5 mm overlap on each side of a 75 mm case opening"
+      }
+    }
+  },
+  {
+    "id": "zorro",
+    "title": "Zorro LAN IDE CP",
+    "projects": {
+      "zorro-lan-ide-cp-lan-mount": {
+        "name": "LAN socket mount",
+        "description": "Adjustable PCB bracket with a close-fitting bezel, captive M3 nuts and reinforced feet"
+      },
+      "zorro-lan-ide-cp/ethernet-bezel-spacers": {
+        "name": "Ethernet bezel spacers",
+        "description": "Paired 12–16 mm blocks with captive M3 nuts and adjustable bezel fixings"
+      }
+    }
+  }
+]

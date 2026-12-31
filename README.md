@@ -13,6 +13,8 @@ Printable drive trays, port brackets and mounting parts for the Amiga 2000 EATX,
 
 Choose a part to see its files, dimensions and fitting notes. Check the case and mounting points before printing. The available file formats are listed for each design.
 
+<!-- PRINT-PROJECTS:START -->
+
 ### Amiga 2000 EATX · Fractal Design Focus G
 
 | Part | Fit and purpose | Files |
@@ -39,6 +41,7 @@ Choose a part to see its files, dimensions and fitting notes. Check the case and
 | [LAN socket mount](zorro-lan-ide-cp-lan-mount/) | Adjustable PCB bracket with a close-fitting bezel, captive M3 nuts and reinforced feet | STL, OpenSCAD |
 | [Ethernet bezel spacers](zorro-lan-ide-cp/ethernet-bezel-spacers/) | Paired 12–16 mm blocks with captive M3 nuts and adjustable bezel fixings | STL, OpenSCAD |
 
+<!-- PRINT-PROJECTS:END -->
 
 ## Reproduction
 

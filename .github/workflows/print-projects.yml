@@ -1,0 +1,41 @@
+name: Refresh print project list
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  # Catch up before the website's scheduled checks, including automated pushes.
+  schedule:
+    - cron: '11 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: print-readme
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'HoodPaul/amiga-3d-prints' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Check grouping, links and existing text
+        run: node --test .github/project-list/update.test.cjs
+      - name: Build the project list from tracked files
+        run: node .github/project-list/update.cjs
+      - name: Publish only a changed README
+        run: |
+          if git diff --quiet -- README.md; then
+            echo 'Project list is up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md
+          git commit -m 'Refresh the 3D print project list' -- README.md
+          git push origin HEAD:main
