@@ -1,5 +1,10 @@
 [
   {
+    "id": "a1200-tower",
+    "title": "Amiga 1200 Tower",
+    "projects": {}
+  },
+  {
     "id": "focus",
     "title": "Amiga 2000 EATX · Fractal Design Focus G",
     "projects": {

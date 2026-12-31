@@ -82,6 +82,7 @@ function details(folder, md) {
 function category(folder, name) {
   const text = (folder + ' ' + name).replace(/[-_/]+/g,' ');
   if (/\bzorro\s*lan\s*ide\s*cp\b/i.test(text)) return 'zorro';
+  if (/\b(?:a(?:miga)?\s*)?1200\s*tower\b/i.test(text)) return 'a1200-tower';
   if (/\b(?:a(?:miga)?\s*)?4000d?\b/i.test(text)) return 'a4000';
   if (/\b2000\b|\ba2000\b/i.test(text) && /\bfocus\s*g\b/i.test(text)) return 'focus';
   return 'other';

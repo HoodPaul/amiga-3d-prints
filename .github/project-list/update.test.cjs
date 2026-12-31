@@ -72,3 +72,12 @@ test('only valid marked regions change and captions are unique', () => {
   const crlf = source.replaceAll('\n','\r\n');
   assert.doesNotMatch(update(crlf,[file('a/x.stl')]),/(?<!\r)\n/);
 });
+
+test('A1200 Tower prints have a separate section from A2000 Focus G parts and A1200 wedge parts', () => {
+  const files = ['a1200-tower-usb-hub-mount/mount.3mf','a1200-wedge/foot.stl','a2000-focus-g/caddy.stl'].map(p=>file(p));
+  const result = update(source,files);
+  const tower = result.split('### Amiga 1200 Tower')[1].split('### ')[0];
+  assert.ok(tower.includes('a1200-tower-usb-hub-mount/'));
+  assert.doesNotMatch(tower,/a1200-wedge|a2000-focus-g/);
+  assert.equal(count(result),3);
+});

@@ -1,6 +1,6 @@
 # Amiga 3D Prints
 
-Printable drive trays, port brackets and mounting parts for the Amiga 2000 EATX, Amiga 4000 and Zorro LAN IDE CP.
+Printable drive trays, port brackets and mounting parts for the Amiga 1200 Tower, Amiga 2000 EATX, Amiga 4000 and Zorro LAN IDE CP.
 
 > [!WARNING]
 > **Hobbyist project. Build and use at your own risk.**

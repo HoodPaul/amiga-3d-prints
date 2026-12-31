@@ -6,7 +6,7 @@ Start the project README with a short heading and a paragraph explaining where t
 
 [Refresh print project list](https://github.com/HoodPaul/amiga-3d-prints/actions/workflows/print-projects.yml) runs after pushes to `main` and checks again every six hours. It commits only changes between the two project markers in the [main README](../../README.md). Removing the last model removes the entry. To refresh manually, select **Run workflow** on `main`.
 
-New projects appear automatically. A matching folder name or heading puts them under Zorro LAN IDE CP, Amiga 4000 or the Amiga 2000 Focus G. Other designs go under **Other Amiga parts**. To specify a group, short name or fit note, add the folder to [captions.json](captions.json). Use plain text and keep the existing group IDs. Listed captions come first, followed by newly discovered projects in folder order.
+New projects appear automatically. A matching folder name or heading puts them under Amiga 1200 Tower, Amiga 2000 Focus G, Amiga 4000 or Zorro LAN IDE CP. Other designs go under **Other Amiga parts**. To specify a group, short name or fit note, add the folder to [captions.json](captions.json). Use plain text and keep the existing group IDs. Listed captions come first, followed by newly discovered projects in folder order.
 
 The [website](https://hoodpaul.github.io/amiga-builds/designs.html#printed-parts) reads the first two table columns. The [profile](https://github.com/HoodPaul#printed-parts-and-repairs) reads the website catalogue. Each refreshes separately. Keep the project name and relative folder link in the first column, and the description in the second.
 
