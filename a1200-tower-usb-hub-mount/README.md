@@ -1,14 +1,16 @@
 # A1200 Tower USB hub mount
 
-This bracket holds a USB hub below the power supply in a Fractal Design Focus G. It reuses the two holes for a dummy load on [arymanx’s rear panel](https://www.amibay.com/members/arymanx.15647/).
+This bracket holds the sky-blue four-port GL850G USB 2.0 hub fitted to the back of the RISKYKVM keyboard and mouse adaptor.
 
-[Download the 3MF](https://github.com/HoodPaul/amiga-3d-prints/raw/refs/heads/main/a1200-tower-usb-hub-mount/A1200-Tower-USB-Hub-Mount.3mf) · [A1200 Tower build diary](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html#rear-panel-and-baseplate)
+[Download the STL](https://github.com/HoodPaul/amiga-3d-prints/raw/refs/heads/main/a1200-tower-usb-hub-mount/A1200-Tower-USB-Hub-Mount.stl) · [Download the 3MF](https://github.com/HoodPaul/amiga-3d-prints/raw/refs/heads/main/a1200-tower-usb-hub-mount/A1200-Tower-USB-Hub-Mount.3mf) · [A1200 Tower build diary](https://hoodpaul.github.io/amiga-builds/builds/a1200-tower.html#rear-panel-and-baseplate)
 
 ![Inside face with the four hub supports and the hexagonal recess for the M3 nut](Preview.png)
 
 ## Fitting the mount
 
-I fitted this to the [Amiga conversion panel](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) supplied by [arymanx](https://www.amibay.com/members/arymanx.15647/). The panel already had both holes, so I didn’t need to drill the case.
+I used the [sky-blue four-port GL850G hub from AliExpress](https://www.aliexpress.com/item/1005003614172238.html). The four posts on the mount are spaced 22 × 31 mm centre to centre.
+
+I fitted the bracket below the PSU in my Fractal Design Focus G, using the [Amiga conversion panel](https://www.amibay.com/threads/customized-back-panel-for-amiga-600-1200.2445380/) supplied by [arymanx](https://www.amibay.com/members/arymanx.15647/). I reused the two holes intended for a dummy load, so I didn’t need to drill the case.
 
 1. Position the upright face against the inside of the rear panel, below the PSU.
 2. Fit the locating peg into the lower hole. This stops the bracket rotating.
@@ -32,6 +34,11 @@ These are nominal measurements from the model. Check your panel and USB hub agai
 
 ## Printing
 
-Open the [original 3MF](A1200-Tower-USB-Hub-Mount.3mf) in millimetres at 100% scale. The file contains six bodies. Keep them together in their original positions and place the flat base on the print bed. Check the slicer preview before printing.
+Choose one file and print at 100% scale in millimetres.
+
+- The [STL](A1200-Tower-USB-Hub-Mount.stl) combines the six bodies into one watertight mesh.
+- The [original 3MF](A1200-Tower-USB-Hub-Mount.3mf) keeps the six bodies separate. Leave them in their original positions.
+
+Place the flat base on the print bed. Check that the slicer shows four posts, the rear locating peg and the M3 nut recess.
 
 See the [safety notes](../DISCLAIMER.md) and [reproduction terms](../NOTICE.md).
